@@ -1,3 +1,5 @@
+- [_MCP: AI 모델 통합 프로토콜 표준화](https://www.genspark.ai/agents?id=79228cef-2799-4bf6-9094-221a9255e85b)
+
 ## 1. MCP 개요
 
 ### 정의
