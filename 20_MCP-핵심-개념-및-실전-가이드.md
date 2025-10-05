@@ -1,24 +1,3 @@
-## MCP 개요
-
-**Model Context Protocol (MCP)**는 AI 모델이 외부 도구, 데이터, 서비스와 표준화된 방식으로 상호작용할 수 있게 하는 프로토콜입니다.
-
-### MCP 아키텍처
-
-```mermaid
-graph LR
-    A[사용자] --> B[호스트/클라이언트<br/>VSCode, Claude 등]
-    B --> C[MCP 서버 1<br/>파일시스템]
-    B --> D[MCP 서버 2<br/>GitHub]
-    B --> E[MCP 서버 3<br/>Database]
-    C --> F[AI 모델]
-    D --> F
-    E --> F
-    F --> B
-    B --> A
-```
-
----
-
 ## VSCode에서의 MCP 활용
 
 ### MCP 서버 설정 방법
